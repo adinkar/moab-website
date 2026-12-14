@@ -6,7 +6,7 @@ Moab, Utah is known for its natural sandstone arches. They have stood for thousa
 ## Positioning
 Moab Consulting is a Silicon Valley boutique of senior engineers. We do data engineering, applied AI engineering, and AI agents that automate business workflows. Our clients include startups, unicorns, and established technology companies.
 
-- **Tagline:** Engineering that bears the load.
+- **Tagline:** Data and AI systems built for production.
 - **Contact line:** Tell us about your project.
 - **One-liner:** Moab builds data platforms, AI applications, and agents that run business workflows in production.
 - **Elevator pitch (30 sec):** Many AI projects stop at the prototype stage. Moab is a small team of senior engineers that puts them into production. We build the data pipelines, AI applications, and workflow agents for supply chain, finance, and healthcare. You own everything we build.
