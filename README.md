@@ -4,6 +4,8 @@ This is the single-page website for Moab Consulting. It is static HTML with no b
 
 ## Files
 - `index.html`: the whole site (styles and script are inline)
+- `privacy.html`: the privacy notice, linked from the footer
+- `fonts/`: the web fonts (Fraunces, Inter, JetBrains Mono), hosted with the site so no requests go to Google. All three use the SIL Open Font License; the license files are in this folder.
 - `favicon.svg`: the browser tab icon
 - `CNAME`: points GitHub Pages at `moabconsulting.com`
 - `BRAND.md`: the brand guide (logo, colors, type, messaging)
